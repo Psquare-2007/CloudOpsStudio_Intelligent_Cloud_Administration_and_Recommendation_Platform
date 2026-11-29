@@ -1,0 +1,100 @@
+/* =========================================
+   ACTION HISTORY
+========================================= */
+
+.action-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* SEARCH */
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 230px;
+  padding: 10px 13px;
+  background: #091216;
+  border: 1px solid #1b343d;
+  border-radius: 10px;
+  color: #74828e;
+}
+
+.search-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #e8eef5;
+  font-size: 13px;
+}
+
+.search-box input::placeholder {
+  color: #65727e;
+}
+
+/* ACTION HISTORY ICON COLORS */
+
+.recommendation-icon.cyan {
+  color: #31d7ff;
+  background: rgba(49, 215, 255, 0.1);
+}
+
+.recommendation-icon.green {
+  color: #52e879;
+  background: rgba(82, 232, 121, 0.1);
+}
+
+.recommendation-icon.orange {
+  color: #ffad33;
+  background: rgba(255, 173, 51, 0.1);
+}
+
+.recommendation-icon.purple {
+  color: #a970ff;
+  background: rgba(169, 112, 255, 0.1);
+}
+
+/* EMPTY STATE */
+
+.empty-action-state {
+  padding: 50px 20px;
+  text-align: center;
+  color: #7c8995;
+  font-size: 14px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .action-history-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .action-controls {
+    width: 100%;
+  }
+
+  .search-box {
+    flex: 1;
+  }
+}
+
+@media (max-width: 600px) {
+  .action-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-box {
+    width: auto;
+  }
+
+  .page-select-wrapper {
+    width: auto;
+  }
+}

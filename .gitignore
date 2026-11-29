@@ -1,0 +1,45 @@
+
+# Node dependencies
+node_modules/
+**/node_modules/
+
+# Build files
+dist/
+build/
+coverage/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+key/
+
+# Go binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+
+# Logs
+*.log
+logs/
+
+# Python environments
+venv/
+.venv/
+__pycache__/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated demo output
+OUTPUT/
+
+# Duplicate backend archive
+backend.zip

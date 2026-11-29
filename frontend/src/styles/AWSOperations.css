@@ -1,0 +1,728 @@
+/* =========================================================
+   AWS / EC2 OPERATIONS
+   ========================================================= */
+
+.aws-operations {
+  width: 100%;
+  margin-top: 24px;
+  color: #f8fafc;
+}
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.aws-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 24px 28px;
+  margin-bottom: 20px;
+
+  background:
+    radial-gradient(
+      circle at 85% 20%,
+      rgba(34, 211, 238, 0.12),
+      transparent 35%
+    ),
+    linear-gradient(
+      135deg,
+      rgba(15, 23, 42, 0.96),
+      rgba(15, 23, 42, 0.82)
+    );
+
+  border: 1px solid rgba(56, 189, 248, 0.18);
+  border-radius: 18px;
+
+  box-shadow:
+    0 15px 40px rgba(0, 0, 0, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.03);
+}
+
+.aws-header-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.aws-header-icon {
+  width: 52px;
+  height: 52px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 14px;
+
+  color: #67e8f9;
+
+  background: rgba(34, 211, 238, 0.1);
+  border: 1px solid rgba(34, 211, 238, 0.25);
+
+  box-shadow:
+    0 0 25px rgba(34, 211, 238, 0.08);
+}
+
+.aws-header h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.aws-header p {
+  margin: 5px 0 0;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+/* =========================================================
+   BUTTONS
+   ========================================================= */
+
+.aws-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  min-height: 40px;
+  padding: 0 16px;
+
+  border: 1px solid rgba(34, 211, 238, 0.3);
+  border-radius: 10px;
+
+  background: rgba(34, 211, 238, 0.08);
+  color: #67e8f9;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.aws-button:hover {
+  background: rgba(34, 211, 238, 0.16);
+  border-color: rgba(34, 211, 238, 0.55);
+
+  box-shadow:
+    0 0 20px rgba(34, 211, 238, 0.08);
+
+  transform: translateY(-1px);
+}
+
+.aws-button:active {
+  transform: translateY(0);
+}
+
+.aws-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.aws-button.primary {
+  background: linear-gradient(
+    135deg,
+    #06b6d4,
+    #0891b2
+  );
+
+  border-color: #22d3ee;
+  color: #ffffff;
+
+  box-shadow:
+    0 8px 24px rgba(6, 182, 212, 0.18);
+}
+
+.aws-button.primary:hover {
+  background: linear-gradient(
+    135deg,
+    #22d3ee,
+    #06b6d4
+  );
+
+  box-shadow:
+    0 10px 28px rgba(6, 182, 212, 0.28);
+}
+
+.aws-button.danger {
+  color: #fda4af;
+  border-color: rgba(244, 63, 94, 0.3);
+  background: rgba(244, 63, 94, 0.08);
+}
+
+/* =========================================================
+   GRID
+   ========================================================= */
+
+.aws-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+/* =========================================================
+   CARDS
+   ========================================================= */
+
+.aws-card {
+  position: relative;
+
+  padding: 22px;
+
+  background:
+    radial-gradient(
+      circle at 90% 0%,
+      rgba(34, 211, 238, 0.07),
+      transparent 30%
+    ),
+    rgba(15, 23, 42, 0.86);
+
+  border: 1px solid rgba(148, 163, 184, 0.12);
+  border-radius: 16px;
+
+  box-shadow:
+    0 12px 30px rgba(0, 0, 0, 0.2);
+
+  overflow: hidden;
+}
+
+.aws-card.full-width {
+  grid-column: 1 / -1;
+}
+
+.aws-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+
+  margin-bottom: 18px;
+}
+
+.aws-card-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.aws-card-title svg {
+  color: #67e8f9;
+}
+
+.aws-card-title h3 {
+  margin: 0;
+
+  font-size: 16px;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.aws-card-subtitle {
+  margin: 4px 0 0 26px;
+
+  color: #64748b;
+  font-size: 12px;
+}
+
+/* =========================================================
+   STATUS
+   ========================================================= */
+
+.aws-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+
+  padding: 6px 10px;
+
+  border-radius: 999px;
+
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.aws-status.running {
+  color: #6ee7b7;
+  background: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+}
+
+.aws-status.stopped {
+  color: #fda4af;
+  background: rgba(244, 63, 94, 0.1);
+  border: 1px solid rgba(244, 63, 94, 0.25);
+}
+
+.aws-status.pending {
+  color: #fcd34d;
+  background: rgba(245, 158, 11, 0.1);
+  border: 1px solid rgba(245, 158, 11, 0.25);
+}
+
+.aws-status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+/* =========================================================
+   INSTANCE DETAILS
+   ========================================================= */
+
+.aws-instance-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.aws-info-item {
+  padding: 14px;
+
+  background: rgba(2, 6, 23, 0.38);
+
+  border: 1px solid rgba(148, 163, 184, 0.08);
+  border-radius: 11px;
+}
+
+.aws-info-label {
+  display: block;
+
+  margin-bottom: 6px;
+
+  color: #64748b;
+
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.aws-info-value {
+  display: block;
+
+  color: #e2e8f0;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  word-break: break-word;
+}
+
+.aws-info-value.mono {
+  font-family:
+    "SFMono-Regular",
+    Consolas,
+    "Liberation Mono",
+    monospace;
+
+  color: #67e8f9;
+}
+
+/* =========================================================
+   FORM
+   ========================================================= */
+
+.aws-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.aws-form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.aws-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.aws-field label {
+  color: #94a3b8;
+
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.aws-input,
+.aws-textarea,
+.aws-select {
+  width: 100%;
+  box-sizing: border-box;
+
+  padding: 11px 12px;
+
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  border-radius: 9px;
+
+  outline: none;
+
+  background: rgba(2, 6, 23, 0.65);
+  color: #f8fafc;
+
+  font-family: inherit;
+  font-size: 13px;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.aws-input:focus,
+.aws-textarea:focus,
+.aws-select:focus {
+  border-color: rgba(34, 211, 238, 0.55);
+
+  background: rgba(2, 6, 23, 0.85);
+
+  box-shadow:
+    0 0 0 3px rgba(34, 211, 238, 0.07);
+}
+
+.aws-textarea {
+  min-height: 105px;
+  resize: vertical;
+
+  font-family:
+    "SFMono-Regular",
+    Consolas,
+    "Liberation Mono",
+    monospace;
+}
+
+.aws-input::placeholder,
+.aws-textarea::placeholder {
+  color: #475569;
+}
+
+/* =========================================================
+   COMMAND TERMINAL
+   ========================================================= */
+
+.aws-command-input {
+  display: flex;
+  align-items: stretch;
+  gap: 10px;
+}
+
+.aws-command-input .aws-input {
+  flex: 1;
+}
+
+.aws-terminal {
+  margin-top: 14px;
+
+  min-height: 130px;
+  max-height: 320px;
+
+  padding: 16px;
+
+  overflow: auto;
+
+  border-radius: 10px;
+
+  background: #020617;
+
+  border: 1px solid rgba(34, 211, 238, 0.12);
+
+  box-shadow:
+    inset 0 0 30px rgba(0, 0, 0, 0.3);
+}
+
+.aws-terminal-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  margin-bottom: 12px;
+
+  color: #64748b;
+
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.aws-terminal-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #22d3ee;
+  box-shadow: 0 0 8px rgba(34, 211, 238, 0.5);
+}
+
+.aws-terminal pre {
+  margin: 0;
+
+  color: #a7f3d0;
+
+  font-family:
+    "SFMono-Regular",
+    Consolas,
+    "Liberation Mono",
+    monospace;
+
+  font-size: 12px;
+  line-height: 1.6;
+
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* =========================================================
+   DEPLOYMENT RESULT
+   ========================================================= */
+
+.aws-result {
+  margin-top: 14px;
+  padding: 14px;
+
+  border-radius: 10px;
+
+  background: rgba(16, 185, 129, 0.06);
+  border: 1px solid rgba(16, 185, 129, 0.16);
+}
+
+.aws-result-title {
+  margin-bottom: 8px;
+
+  color: #6ee7b7;
+
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.aws-result pre {
+  margin: 0;
+
+  color: #cbd5e1;
+
+  font-family:
+    "SFMono-Regular",
+    Consolas,
+    "Liberation Mono",
+    monospace;
+
+  font-size: 11px;
+  line-height: 1.5;
+
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* =========================================================
+   ERROR
+   ========================================================= */
+
+.aws-error {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+
+  margin-bottom: 18px;
+  padding: 13px 15px;
+
+  border-radius: 10px;
+
+  color: #fda4af;
+
+  background: rgba(244, 63, 94, 0.07);
+  border: 1px solid rgba(244, 63, 94, 0.2);
+
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.aws-error svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* =========================================================
+   SUCCESS
+   ========================================================= */
+
+.aws-success {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  margin-bottom: 18px;
+  padding: 12px 14px;
+
+  border-radius: 10px;
+
+  color: #6ee7b7;
+
+  background: rgba(16, 185, 129, 0.07);
+  border: 1px solid rgba(16, 185, 129, 0.18);
+
+  font-size: 12px;
+}
+
+/* =========================================================
+   LOADING
+   ========================================================= */
+
+.aws-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  min-height: 180px;
+
+  color: #94a3b8;
+
+  font-size: 13px;
+}
+
+.aws-spinner {
+  width: 17px;
+  height: 17px;
+
+  border: 2px solid rgba(34, 211, 238, 0.2);
+  border-top-color: #22d3ee;
+
+  border-radius: 50%;
+
+  animation: aws-spin 0.8s linear infinite;
+}
+
+@keyframes aws-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================================================
+   EMPTY STATE
+   ========================================================= */
+
+.aws-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 180px;
+
+  color: #64748b;
+
+  text-align: center;
+}
+
+.aws-empty svg {
+  margin-bottom: 10px;
+  color: #475569;
+}
+
+.aws-empty strong {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.aws-empty span {
+  margin-top: 5px;
+  font-size: 12px;
+}
+
+/* =========================================================
+   FOOTER / META
+   ========================================================= */
+
+.aws-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+
+  margin-top: 15px;
+
+  color: #64748b;
+
+  font-size: 11px;
+}
+
+.aws-meta-badge {
+  padding: 5px 8px;
+
+  border-radius: 6px;
+
+  background: rgba(148, 163, 184, 0.06);
+  border: 1px solid rgba(148, 163, 184, 0.1);
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1000px) {
+  .aws-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .aws-card.full-width {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 700px) {
+  .aws-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .aws-header .aws-button {
+    width: 100%;
+  }
+
+  .aws-instance-grid,
+  .aws-form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .aws-command-input {
+    flex-direction: column;
+  }
+
+  .aws-command-input .aws-button {
+    width: 100%;
+  }
+}
+
+.admin-summary-content {
+  min-width: 0;
+  flex: 1;
+  overflow: hidden;
+}
+
+.admin-summary-content strong {
+  display: block;
+  margin-top: 4px;
+  color: #f1fbff;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}

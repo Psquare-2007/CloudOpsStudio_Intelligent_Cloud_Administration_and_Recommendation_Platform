@@ -1,0 +1,52 @@
+.back-button-wrapper {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.back-to-dashboard {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  padding: 10px 16px;
+
+  background: #0b171c !important;
+  color: #38d9ff !important;
+
+  border: 1px solid #38d9ff !important;
+  border-radius: 10px;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+  visibility: visible !important;
+  opacity: 1 !important;
+
+  position: relative;
+  z-index: 100;
+
+  transition: all 0.25s ease;
+}
+
+.back-to-dashboard:hover {
+  background: #102a33 !important;
+  box-shadow: 0 0 20px rgba(56, 217, 255, 0.25);
+  transform: translateX(-4px);
+}
+
+.back-to-dashboard svg {
+  color: #38d9ff !important;
+  transition: transform 0.25s ease;
+}
+
+.back-to-dashboard:hover svg {
+  transform: translateX(-4px);
+}
+
+.back-to-dashboard:active {
+  transform: scale(0.97);
+}
